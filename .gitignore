@@ -1,0 +1,60 @@
+# ===== 数据与样本 =====
+data/
+datasets/
+adv_dataset/
+modified_images_new/
+modified_images_new_cross/
+modified_images_ori/
+modified_images_ori_cross/
+Tiny_Imagenet_test_ori/
+test_image_for_pict/
+
+# ===== 训练 / 实验产物 =====
+save/
+log/
+logs/
+checkpoint/
+checkpoints/
+experiments/
+runs/
+remake/
+wandb/
+different_attacks/
+
+# ===== 第三方仓库（按 README 指引获取）=====
+BackdoorBox/
+DVBW/
+Untargeted_Backdoor_Watermark/
+Sleeper-Agent/
+contextual_loss_pytorch/
+
+# ===== 模型权重（体积过大，单独发布）=====
+*.pt
+*.pth
+*.pth.tar
+*.ckpt
+*.bin
+*.onnx
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ===== 编辑器 / 系统 =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ===== 临时文件 =====
+tmp.*
+*.tmp
+*.log
