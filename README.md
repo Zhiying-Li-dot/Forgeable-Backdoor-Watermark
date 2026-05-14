@@ -219,13 +219,10 @@ triggers/trans_Trigger_<trigger>_<model>_<attack>_<trigger>.png / .pt
 
 本项目为以下作者团队完成的科研工作的代码实现，仅用于学术研究与教学复现，**禁止用于任何商业或攻击性用途**。使用本代码所引发的一切后果由使用者自行承担。
 
-**作者**
+**作者团队**
 
 - 李志颖（Zhiying Li）—— 暨南大学 网络空间安全学院
 - 刘智（Zhi Liu）—— 暨南大学 网络空间安全学院
 - 刘东杰（Dongjie Liu）—— 暨南大学 网络空间安全学院
-- 卓圣达（Shengda Zhuo）—— 暨南大学 网络空间安全学院
 - 耿光刚（Guanggang Geng）—— 暨南大学 网络空间安全学院
-- 翁健（Jian Weng）—— 暨南大学 网络空间安全学院
-- 吕善翔（Shanxiang Lyu）—— 暨南大学 网络空间安全学院
 - 靳小波（Xiaobo Jin）—— 西交利物浦大学
